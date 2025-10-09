@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+header {
+  background: #333366;
+  color: white;
+  text-align: center;
+  padding: 20px 0px;
+}
+.banner {
+  width: 800px;
+  margin: 30px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

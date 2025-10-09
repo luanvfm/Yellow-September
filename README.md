@@ -2,5 +2,7 @@
 Digital WebPage Honoring The Yellow September Month
 
 
-## Git Test
+## The project was made using raw HTML and CSS
+
+
 
